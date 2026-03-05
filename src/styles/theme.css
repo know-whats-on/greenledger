@@ -1,0 +1,64 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --bg-deep: #0a0f0a;
+  --bg-card: #111a11;
+  --bg-subtle: #162016;
+  --green-primary: #22c55e;
+  --green-dim: #166534;
+  --green-glow: rgba(34, 197, 94, 0.15);
+  --text-primary: #f0fdf4;
+  --text-secondary: #86efac;
+  --text-muted: #6b7f6b;
+  --border-green: rgba(34, 197, 94, 0.12);
+  --danger: #ef4444;
+  --warning: #f59e0b;
+
+  --background: var(--bg-deep);
+  --foreground: var(--text-primary);
+  --card: var(--bg-card);
+  --card-foreground: var(--text-primary);
+  --border: var(--border-green);
+  --input: var(--bg-subtle);
+  
+  --font-family-body: 'DM Sans', sans-serif;
+  --font-family-heading: 'Space Grotesk', sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-bg-deep: var(--bg-deep);
+  --color-bg-card: var(--bg-card);
+  --color-bg-subtle: var(--bg-subtle);
+  --color-green-primary: var(--green-primary);
+  --color-green-dim: var(--green-dim);
+  --color-green-glow: var(--green-glow);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-border-green: var(--border-green);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+
+  --font-body: var(--font-family-body);
+  --font-heading: var(--font-family-heading);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-semibold;
+  }
+}
